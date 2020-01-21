@@ -2,6 +2,7 @@ This week we will look at image processing in JavaScript with convolutional neur
 [[https://github.com/sergejhorvat/TensorFlow-Data-and-Deployment-Specialization/blob/master/Browser-based%20Models%20with%20TensorFlow/Images/W2L1P01.png]]
 
 `
+
 function getModel() {
 	model = tf.sequential();
 
@@ -17,5 +18,6 @@ function getModel() {
 
 	return model;
 }
+
 
 `
