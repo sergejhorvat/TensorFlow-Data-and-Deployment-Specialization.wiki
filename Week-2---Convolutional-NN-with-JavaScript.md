@@ -2,7 +2,7 @@ This week we will look at image processing in JavaScript with convolutional neur
 [[https://github.com/sergejhorvat/TensorFlow-Data-and-Deployment-Specialization/blob/master/Browser-based%20Models%20with%20TensorFlow/Images/W2L1P01.png]]
 
 `
-function getModel() {
+  function getModel() {
 	model = tf.sequential();
 
 	model.add(tf.layers.conv2d({inputShape: [28, 28, 1], kernelSize: 3, filters: 8, activation: 'relu'}));
@@ -16,5 +16,5 @@ function getModel() {
 	model.compile({optimizer: tf.train.adam(), loss: 'categoricalCrossentropy', metrics: ['accuracy']});
 
 	return model;
-}
+  }
 `
